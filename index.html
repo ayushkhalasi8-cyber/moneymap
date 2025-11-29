@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MoneyMap</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              'primary': '#0d9488', // Teal-600
+              'primary-dark': '#0f766e', // Teal-700
+              'secondary': '#22c55e', // Green-500
+              'background': {
+                light: '#f1f5f9', // Slate 100
+                dark: '#0c1424'   // Custom Dark Blue
+              },
+              'card': {
+                light: '#ffffff',
+                dark: '#172134' // Lighter Custom Dark Blue
+              },
+              'text-primary': {
+                light: '#1e293b', // Slate 800
+                dark: '#f1f5f9'   // Slate 100
+              },
+              'text-secondary': {
+                light: '#64748b', // Slate 500
+                dark: '#94a3b8'   // Slate 400
+              },
+              'danger': '#ef4444',
+              'border': {
+                light: '#e2e8f0', // Slate 200
+                dark: '#2a364d'   // Custom Dark Border
+              }
+            },
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "recharts": "https://aistudiocdn.com/recharts@^2.12.7",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.16.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-background-light dark:bg-background-dark font-sans transition-colors duration-300">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
